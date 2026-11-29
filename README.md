@@ -57,6 +57,8 @@
 ## 면접 질문 리스트
 <details> 
  <summary>🌲 Algorithm</summary>
+
+- [](https://github.com/woowacourse-6th-computer-sign-pen/comsa-interview-study/discussions/15)
  
 </details>
 
